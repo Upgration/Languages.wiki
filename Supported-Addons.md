@@ -12,6 +12,6 @@ We try to support as many addons as possible, and we'll gladly support yours.
     - [VoidChar](https://www.gmodstore.com/market/view/6558)
 - **Superior Team**
     - [Superior Keypads](https://www.gmodstore.com/market/view/skeypads)
-- **Brickwall Team
+- **Brickwall Team**
     - [DarkRP Foundation](https://www.gmodstore.com/market/view/6386)
     - [Brick's Crafting](https://www.gmodstore.com/market/view/6672)
